@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AutoBlog - Simple Car Blog</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #f4f4f4;
+    }
+    header {
+      background: #000;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #333;
+      overflow: hidden;
+    }
+    nav a {
+      float: left;
+      display: block;
+      color: #fff;
+      text-align: center;
+      padding: 14px 20px;
+      text-decoration: none;
+    }
+    nav a:hover {
+      background: #575757;
+    }
+    .container {
+      padding: 20px;
+    }
+    .post {
+      background: #fff;
+      margin-bottom: 20px;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .post img {
+      max-width: 100%;
+      border-radius: 10px;
+    }
+    .post h2 {
+      margin-top: 10px;
+      color: #333;
+    }
+    .post p {
+      color: #555;
+    }
+    footer {
+      background: #222;
+      color: #ccc;
+      text-align: center;
+      padding: 10px;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>AutoBlog</h1>
+    <p>Your daily dose of car news and reviews</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Reviews</a>
+    <a href="#">News</a>
+    <a href="#">About</a>
+  </nav>
+
+  <div class="container">
+    <div class="post">
+      <img src="https://via.placeholder.com/800x300?text=Tesla+Model+S" alt="Tesla Model S">
+      <h2>Tesla Model S Review</h2>
+      <p>The Tesla Model S is an all-electric sedan offering futuristic features, incredible speed, and autopilot capabilities. This review covers all you need to know before buying.</p>
+    </div>
+    <div class="post">
+      <img src="https://via.placeholder.com/800x300?text=Mustang+GT" alt="Mustang GT">
+      <h2>Ford Mustang GT - Classic Power</h2>
+      <p>The Mustang GT continues its legacy with powerful performance and retro-modern design. See why it's still a muscle car favorite in 2025.</p>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 AutoBlog. All rights reserved.
+  </footer>
+</body>
+</html>
